@@ -1,13 +1,16 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        int freq[]=new int[26];
+
         if(s.length()!=t.length()) return false;
 
-        for(int i=0;i<s.length();i++){
-            freq[s.charAt(i)-'a']++;
-            freq[t.charAt(i)-'a']--;
+        int freq[]=new int[26];
+
+        for(char ch:s.toCharArray()){
+            freq[ch-'a']++;
         }
-        
+        for(char ch:t.toCharArray()){
+            freq[ch-'a']--;
+        }
         for(int i=0;i<freq.length;i++){
             if(freq[i]!=0) return false;
         }

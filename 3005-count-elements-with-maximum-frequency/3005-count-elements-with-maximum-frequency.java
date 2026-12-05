@@ -5,16 +5,14 @@ class Solution {
         for(int num:nums){
             map.put(num,map.getOrDefault(num,0)+1);
         }
+        int max=0;
+        for(int key:map.keySet()){
+            max=Math.max(max,map.get(key));
+        }
         int count=0;
         for(int key:map.keySet()){
-            count=Math.max(count,map.get(key));
+            if(map.get(key)==max) count++;
         }
-        int ans=0;
-        for(int key:map.keySet()){
-            if(map.get(key)==count){
-                ans+=map.get(key);
-            }
-        }
-        return ans;
+        return max*count;
     }
 }

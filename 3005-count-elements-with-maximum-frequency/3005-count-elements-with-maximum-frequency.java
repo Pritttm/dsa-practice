@@ -2,12 +2,10 @@ class Solution {
     public int maxFrequencyElements(int[] nums) {
         HashMap<Integer,Integer>map=new HashMap<>();
 
+        int max=0;
         for(int num:nums){
             map.put(num,map.getOrDefault(num,0)+1);
-        }
-        int max=0;
-        for(int key:map.keySet()){
-            max=Math.max(max,map.get(key));
+            max=Math.max(max,map.get(num));
         }
         int count=0;
         for(int key:map.keySet()){

@@ -1,5 +1,13 @@
 class Solution {
-    private void swap(int[] nums, int l,int r){
+    public void rotate(int[] nums, int k) {
+        
+        k%=nums.length;
+
+        shift(nums,0,nums.length-1);
+        shift(nums,0,k-1);
+        shift(nums,k,nums.length-1);
+    }
+    private void shift(int nums[],int l,int r){
         while(l<r){
             int temp=nums[l];
             nums[l]=nums[r];
@@ -7,13 +15,5 @@ class Solution {
             l++;
             r--;
         }
-    }
-    public void rotate(int[] nums, int k) {
-
-        k=k % nums.length;
-
-        swap(nums,0,nums.length-1);
-        swap(nums,0,k-1);
-        swap(nums,k,nums.length-1);
     }
 }

@@ -24,6 +24,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Pritttm/dsa-practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pritttm/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Pritttm/dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/Pritttm/dsa-practice/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Pritttm/dsa-practice/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pritttm/dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Pritttm/dsa-practice/tree/master/0152-maximum-product-subarray) |
@@ -497,6 +498,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Pritttm/dsa-practice/tree/master/0011-container-with-most-water) |
+| [0134-gas-station](https://github.com/Pritttm/dsa-practice/tree/master/0134-gas-station) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pritttm/dsa-practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/Pritttm/dsa-practice/tree/master/1903-largest-odd-number-in-string) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Pritttm/dsa-practice/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
